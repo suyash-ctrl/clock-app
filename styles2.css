@@ -1,0 +1,110 @@
+*{
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+body{
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+}
+
+.card{
+  width: 320px;
+  background: black;
+  border-radius: 24px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tt{
+  color: white;
+  text-align: center;
+  margin: 0;
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+.pause{
+    gap: 8px;
+    padding: 10px;
+    margin: 6px;
+
+}
+
+.display{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#seconds{
+  width: 300px;
+  display:flex;
+  height: 48px;
+  background: #111;
+  color: rgb(255, 251, 22);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius:8px;
+  font-size: 20px;
+  box-shadow: inset 0 0 6px rgba(0, 255, 200, .4);
+}
+
+.colon{
+  color: white;
+  font-size: 20px;
+}
+
+.controls{
+  display: flex;
+  justify-content: center;
+  flex-direction:column;
+  gap: 8px;
+}
+.text{
+    display: flex;
+    color: white;
+    font-size: 14px;
+    border-radius: 14px;
+    background: rgba(18, 83, 69, 0.4);
+    box-shadow: inset 0 0 6px rgba(212, 145, 18, 0.4);
+    align-items: center;
+
+}
+#value{
+    flex: 1;
+    padding: 1px;
+    border-radius: 14px;
+    font-size: 14px;
+    color: white;
+    background: #2c2a2a;
+    height: 36px;
+}
+.flexy{
+    gap: 6px;
+    display: flex;
+}
+button{
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #222;
+  color: white;
+  font-size: 14px;
+  justify-content: center;
+ 
+}
+
+button:hover{
+  background: #333;
+
+}
